@@ -1,5 +1,6 @@
 import spotifyimg from "../assets/images/projects/Spotify-Clone.png";
 import portfolioimg from "../assets/images/projects/Portfolio.png";
+import nextcartimg from "../assets/images/projects/NexCart.png";
 const projects = [
   {
     id: 1,
@@ -18,6 +19,27 @@ const projects = [
   },
   {
     id: 2,
+    image: nextcartimg,
+    title: "NexCart",
+    description: "A modern e-commerce platform for seamless online shopping.",
+    features: [
+      "Smart product search, filters, & detailed listings",
+      "Secure authentication, cart, wishlist, & checkout",
+      "Responsive shopping with product comparison and persistent cart",
+    ],
+    technologies: [
+      "React",
+      "Vite",
+      "Tailwind CSS",
+      "JavaScript",
+      "Clerk",
+      "Axios",
+    ],
+    liveDemo: "https://nex-cart-gamma.vercel.app/",
+    github: "https://github.com/Jayeshrakhonde07/NexCart.git",
+  },
+  {
+    id: 3,
     image: spotifyimg,
     title: "Mini Spotify",
     description:
