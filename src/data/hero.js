@@ -1,4 +1,4 @@
-import myResume from "../assets/documents/resume/Jayesh_Rakhonde_Resume.pdf";
+import myResume from "../assets/documents/resume/Jayesh-Rakhonde-Resume.pdf";
 import { FaGithub, FaLinkedin } from "react-icons/fa";
 import { TfiEmail } from "react-icons/tfi";
 const hero = {
