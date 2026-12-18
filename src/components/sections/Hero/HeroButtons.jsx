@@ -1,5 +1,6 @@
 import { FaArrowRight } from "react-icons/fa";
-import { FiDownload } from "react-icons/fi";
+import { GoArrowUpRight } from "react-icons/go";
+
 import { m } from "framer-motion";
 import UsePortfolio from "../../../hooks/UsePortfolio";
 const HeroButtons = () => {
@@ -19,12 +20,13 @@ const HeroButtons = () => {
         whileTap={{ scale: 0.97 }}
         className="group bg-accent px-5 py-2.5 flex items-center justify-center gap-2 rounded-md text-button-text-primary font-bold  hover:shadow-button hover:text-text-main active:shadow-button active:text-text-main transition duration-500 "
       >
-        View Projects
+        My Projects
         <FaArrowRight className="group-hover:translate-x-1 group-active:translate-x-2 transition duration-500" />{" "}
       </m.a>
       <m.a
         href={hero.personal.resume}
-        download="Jayesh_Rakhonde_Resume.pdf"
+        target="_blank"
+        rel="noopener noreferrer"
         initial={{ opacity: 0, x: -15 }}
         animate={{ opacity: 1, x: 0 }}
         transition={{
@@ -36,8 +38,8 @@ const HeroButtons = () => {
         whileTap={{ scale: 0.97 }}
         className="group bg-bg-secondary px-5 py-2.5 flex items-center justify-center gap-2 font-medium text-accent border border-card-border rounded-md hover:bg-accent hover:text-button-text-secondary hover:shadow-button active:bg-accent active:text-button-text-secondary active:shadow-button transition duration-500"
       >
-        Download Resume
-        <FiDownload className="group-hover:translate-y-1 transition duration-500" />
+        View My Resume
+        <GoArrowUpRight className=" group-hover:translate-x-2 group-hover:-translate-y-1  group-hover:text-xl transition duration-500 " />
       </m.a>
     </m.div>
   );
